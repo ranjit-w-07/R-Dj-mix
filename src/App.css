@@ -1,0 +1,33 @@
+/* Global styles for the entire application */
+
+/* Optional: Set a specific font for a modern look if not using Tailwind setup */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+/* Ensure the main container doesn't have horizontal scroll */
+.min-vh-100 {
+    overflow-x: hidden;
+}
+
+/* Add some subtle styling to the main heading */
+.display-6 {
+    letter-spacing: 0.5px;
+    padding-bottom: 5px;
+}
+
+/* --- NEW STYLES FOR FIXED CONTACT FORM --- */
+.fixed-right {
+    /* Pin to the browser viewport */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    /* Ensure it floats above other content */
+    z-index: 1030; 
+
+    /* Allows the button and the card to stack nicely */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
