@@ -31,3 +31,8 @@ body {
     flex-direction: column;
     align-items: flex-end;
 }
+/* Custom column for perfect 5-per-row */
+.col-lg-2-4 {
+  flex: 0 0 20%;
+  max-width: 20%;
+}

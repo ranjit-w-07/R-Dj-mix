@@ -12,7 +12,8 @@ const SongList = () => {
       : songs.filter((song) => song.category === selectedCategory);
 
   return (
-    <div className="container mt-4">
+   <div className="container-fluid px-2 mt-4">
+
 
       {/* Category Buttons */}
       <div className="text-center mb-4">
@@ -31,13 +32,12 @@ const SongList = () => {
       </div>
 
       {/* Songs Grid */}
-      <div className="row">
-        {filteredSongs.map((song) => (
-          <div key={song.id} className="col-md-4 col-sm-6 mb-4">
-            <SongCard song={song} />
-          </div>
-        ))}
-      </div>
+   <div className="song-grid">
+  {filteredSongs.map((song) => (
+      <SongCard key={song.id} song={song} />
+  ))}
+</div>
+
     </div>
   );
 };

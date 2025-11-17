@@ -63,20 +63,24 @@ const App = () => {
 
 
       <main className="flex-grow-1 py-5">
-        <Container fluid>
+        <Container >
 
          
 
           
 
           {/* Song Grid */}
-    <Row 
-  xs={1} 
-  md={2} 
-  lg={3} 
-  xl={4} 
-  className="g-5 px-3 justify-content-center"
+  <Row 
+  xs={1}
+  sm={2}
+  md={2}
+  lg={3}
+  xl={3}
+  xxl={4}
+  className="g-4 justify-content-start"
 >
+
+
   {currentSongs.map(song => (
     <Col key={song.id} className="d-flex align-items-stretch">
       <SongCard song={song} />

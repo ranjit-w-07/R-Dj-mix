@@ -15,10 +15,7 @@ const Header = ({ setSelectedCategory, setCurrentPage, selectedCategory }) => {
     <>
       <Navbar bg="dark" variant="dark" expand="lg" sticky="top">
         <Container>
-          <Navbar.Brand 
-  style={{ cursor: "pointer" }} 
-  onClick={() => handleCategory("Home")}
->
+         <Navbar.Brand>
   <span className="text-danger">🎧</span> <strong>DJ Remix Hub</strong>
 </Navbar.Brand>
 
